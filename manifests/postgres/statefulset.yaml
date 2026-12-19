@@ -7,11 +7,11 @@ spec:
   serviceName: postgres
   replicas: 1
   selector:
-    matchLables:
+    matchLabels:
       app: postgres
   template:
     metadata:
-      lables:
+      labels:
         app: postgres
     spec:
       containers:
