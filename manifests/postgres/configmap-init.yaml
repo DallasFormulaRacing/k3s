@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: postgres-init-sql
+  namespace: postgres
+data:
+  01-init.sql: |
+    CREATE DATABASE pm_dashboard;
+    CREATE DATABASE data_pipeline;
+    CREATE DATABASE airflow;
+    \connect pm_dashboard
+    CREATE EXTENSION IF NOT EXISTS vector;
