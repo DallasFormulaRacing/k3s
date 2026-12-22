@@ -8,7 +8,7 @@ spec:
   source:
     repoURL: https://github.com/DallasFormulaRacing/k3s.git
     targetRevision: main
-    path: mainfests/dfr-website
+    path: manifests/dfr-website
   destination:
     server: https://kubernetes.default.svc
     namespace: dfr-website
