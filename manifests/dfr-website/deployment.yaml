@@ -1,0 +1,30 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: dfr-website
+  namespace: dfr-website
+  labels:
+    app: dfr-website
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: dfr-website
+  template:
+    metadata:
+      labels:
+        app: dfr-website
+    spec:
+      containers:
+        - name: web
+          image: dfrsoftwareregistry/dfr-website:web-deb196e
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 3000
+          resources:
+            requests:
+              cpu: "100m"
+              memory: "256Mi"
+            limits:
+              cpu: "500m"
+              memory: "512Mi"
