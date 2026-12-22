@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
         - name: web
-          image: dfrsoftwareregistry/dfr-website:web-deb196e
+          image: dfrsoftwareregistry/dfr-website:web-f62babd
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 3000
